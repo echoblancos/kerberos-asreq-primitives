@@ -1,6 +1,6 @@
 Hey, this is the PoC for two Kerberos AS-REQ primitives I stumbled on while poking at Kerberoasting evasion on Windows Server 2025. The whole point was to leave the happy path of common Kerberoast tools, the one where Impacket's `getKerberosTGT` hardcodes `sname=krbtgt` and nobody questions it, and see what the KDC actually does on the AS-REQ side.
 
-**Full writeup: [Part-1](https://echoblancos.com/research/cross-account-as-rep-kerberoasting-4769-uretmeden-service-account-hash-cikartmak/en), [Part-2](http://echoblancos.com/research/as-req-uzerinden-sessiz-domain-user-enumeration-windows-kdc-audit-kor-noktalari/en)**
+**Full writeup: [Part-1](https://echoblancos.com/research/cross-account-as-rep-kerberoasting-4769-uretmeden-service-account-hash-cikartmak/en), [Part-2](https://echoblancos.com/research/as-req-uzerinden-sessiz-domain-user-enumeration-windows-kdc-audit-kor-noktalari/en)**
 
 Two primitives came out of it:
 
